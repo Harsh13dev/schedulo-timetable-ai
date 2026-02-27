@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+env.bak/
+venv.bak/
+
+# Logs
+log/
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+.DS_Store

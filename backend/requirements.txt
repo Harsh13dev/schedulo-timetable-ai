@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+pypdf
+faiss-cpu
+ortools
+python-dotenv
+motor
+structlog
+pytz
